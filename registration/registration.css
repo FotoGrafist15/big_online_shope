@@ -1,0 +1,168 @@
+/*Обнуление*/
+html, body, div, p, h1, h2, h3, h4, h5, h6, ul, li, form, input, button, textarea {margin: 0; padding: 0; border: 0; box-sizing: border-box;}
+*,*:before,*:after{-moz-box-sizing: border-box;-webkit-box-sizing: border-box;box-sizing: border-box;}
+nav,footer,header,aside{display: block;}
+html,body{height:100%;width:100%;font-size:100%;line-height:1;font-size:0.875rem;-ms-text-size-adjust:100%;-moz-text-size-adjust:100%;-webkit-text-size-adjust:100%;}
+input,button,textarea{font-family:inherit;}
+input::-ms-clear{display: none;}
+button{cursor: pointer;}
+button::-moz-focus-inner{padding:0;border:0;}
+a,a:visited{text-decoration: none;}
+a:hover{text-decoration: none;}
+ul li{list-style: none;}
+img{vertical-align: top;}
+h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: inherit;}
+
+@import url(https://fonts.googleapis.com/css?family=Roboto:400,300,500);
+
+body {
+    font-family: 'Roboto', sans-serif;
+    justify-content: center;
+    align-items: center;
+	display: flex;
+    background-image: url(./img/22.jpeg);
+    background-position: 50%;
+    background-size: cover;
+}
+
+.window {
+    border: 3px solid #ffa07ad0;
+    width: 565px;
+    height: 565px;
+    border-radius: 50% 0%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.window__registration {
+    display: none;
+}
+
+.window__people, .window__locker {
+    fill: #ffa07adc;
+}
+
+.form {
+    width: 300px;
+}
+
+.form__title {
+    float: left;
+    color: #ea9f69;
+    font-size: 1.3em;
+    text-transform: uppercase;
+}
+
+.form__showPassword {
+    float: right;
+    color: #fff4c9;
+    border: 1px solid #ffa07acc;
+    padding: 7px 15px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    cursor: pointer;
+}
+
+.form__showPassword:hover {
+    color: #f0d97d;
+}
+
+.form__user {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    padding: 7px;
+    margin-top: 10px;
+}
+
+.form__user:after {
+    content: "";
+    width: 1px;
+    height: 30px;
+    position: absolute;
+    background: #ffa07ace;
+    top: 0px;
+    left: 100%;
+}
+
+.form__lock {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    padding: 7px;
+    margin-top: 10px;
+}
+
+.form__lock:after {
+    content: "";
+    width: 1px;
+    height: 30px;
+    position: absolute;
+    background: #ffa07acc;
+    top: 0px;
+    left: 100%;
+}
+
+.form__userName, .form__userPass, .form__submit {
+    width: 100%;
+    padding: 5px;
+    height: 40px;
+    border-radius: 3px;
+    margin: 5px 0;
+    outline: none;
+}
+
+.form__userName,
+.form__userPass {
+    background: transparent;
+    border: 2px solid #ffa07ac9;
+    padding-left: 45px;
+    color: #FAFAD2;
+}
+
+.form__userName:focus,
+.form__userPass:focus {
+    border-color: #FFDAB9;
+    box-shadow: none;
+}
+
+.form__userName:focus-visible .form__user {
+    background: #FFDAB9 !important;
+}
+
+.form__userName {
+    margin-bottom: 18px;
+}
+
+.form__submit {
+    background: #ffa07ad2;
+    border: none;
+    color: #FAFAD2;
+    text-align: center;
+    font-size: 0.9em;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.form__userName::placeholder{
+    color: #c8c8c8;
+}
+
+.form__userPass::placeholder {
+    color: #c8c8c8;
+}
+
+.form__question {
+    color: #e2e2e2;;
+    font-size: 1.1em;
+    display: flex;
+    justify-content: space-between;
+}
+
+.form__link {
+    color: #e2e2e2;
+    font-size: 1.1em;
+}
